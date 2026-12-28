@@ -9,7 +9,7 @@ from pathlib import Path
 
 TEXT = (
     "You hit snooze nine times yesterday and called every one 'five more "
-    "minutes,' so this morning I settled the whole tab at once."
+    "minutes,' so today I settled the whole tab at once."
 )
 
 
